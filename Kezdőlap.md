@@ -10,7 +10,7 @@ Testvére az [Emmánuel Énektár (Emmet)](https://github.com/emmanuelkozosseg/e
 - Vetítés
     - [Hogyan vetítsek?](./Vetítés)
 - Technikai leírások
-    - [A raktár technikai leírása](./Technikai leírás)
+    - [A raktár technikai leírása](./Technikai-leírás)
     - [Az énekek által használt Emmet.yaml formátum dokumentációja](./Emmet.yaml)
 
 ## Letöltések
