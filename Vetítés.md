@@ -1,6 +1,3 @@
-Hogyan vetítsek?
-================
-
 A vetítést az Emmánuel Közösség eseményein az **OpenSonggal** szoktuk megoldani.
 
 ## Hogyan telepítsem?
