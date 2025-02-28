@@ -358,9 +358,9 @@ Kis C betű jelöli
 
 Az itt felsorolt esetek általában hibás vagy hiányos adatokból erednek, és a feldolgozóknak fel kell készülniük rájuk. Mindegyik esetnél leírjuk a standard kezelését a hibáknak. Mindegyik hiba előtt található egy kis ikon:
 
-* ✔ -- érvényes eset
-* ⚠ -- kezelhető eset, de feldolgozáskor figyelmeztetést kell dobni
-* ❌ -- hiba
+* ✔ érvényes eset
+* ⚠ kezelhető eset, de feldolgozáskor figyelmeztetést kell dobni
+* ❌ hiba
 
 Különleges esetek:
 
