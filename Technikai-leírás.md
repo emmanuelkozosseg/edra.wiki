@@ -1,6 +1,3 @@
-Az Emmánuel Dalraktár technikai leírása
-=================================
-
 ## Emmet.yaml
 Az énekeket egy egyedi, Emmet.yaml nevű formátumban tároljuk, aminek a részleteit az [Emmet.yaml dokumentációjában](./Emmet.yaml) dokumentumban találod.
 
