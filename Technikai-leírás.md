@@ -2,7 +2,7 @@
 Az énekeket egy egyedi, Emmet.yaml nevű formátumban tároljuk, aminek a részleteit az [Emmet.yaml dokumentációjában](./Emmet.yaml) dokumentumban találod.
 
 ## Build infrastruktúra
-Minden alkalommal, amikor egy SemVer-formátumú (pl. `1.2.3`) taget pusholnak a `main` branch-re, elindul egy GitHub Actions workflow, ami a következőket teszi:
+Minden alkalommal, amikor egy SemVer-formátumú (pl. `v1.2.3`) taget pusholnak a `main` branch-re, elindul egy GitHub Actions workflow, ami a következőket teszi:
 
 - Lefuttat több konvertert (OpenSong, JSON, Diatár, stb).
 - A JSON kimenetet átmásolja FTP-vel az Emmet tárhelyére.
