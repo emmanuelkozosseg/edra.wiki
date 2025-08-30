@@ -1,4 +1,4 @@
-![Edra](../blob/main/edra.png)
+![Edra](https://github.com/emmanuelkozosseg/edra/blob/main/edra.png)
 
 # Üdv az **E**mmánuel **D**al**ra**ktárban (Edra)!
 
