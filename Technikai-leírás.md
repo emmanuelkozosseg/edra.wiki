@@ -1,16 +1,37 @@
 ## Emmet.yaml
+
 Az énekeket egy egyedi, Emmet.yaml nevű formátumban tároljuk, aminek a részleteit az [Emmet.yaml dokumentációjában](./Emmet.yaml) dokumentumban találod.
 
+## Verziózás
+
+Az Edra háromtagú SemVer verziót használ `r` előtaggal (pl. `r1.0.0`), a következő konvenciókkal:
+
+- Major verziót bumpolunk, ha olyan változás történik, ami visszafele nem kompatibilis (pl. az Edra konvertereit is igazítani kell hozzá, és a korábbi konverterek nem működnének az újabb verzióval).
+- Minor verziót bumpolunk, ha a felhasználók számára látható változás történik (pl. énekek hozzáadása, mozgatása, eltávolítása, új konverter, régi konverter törlése, konverter kimenetének jelentős átdolgozása, stb).
+- Bugfix verziót bumpolunk minden esetben, ami ennél jelentéktelenebb (pl. látványos változással nem járó infrastrukturális változtatások, énekszövegek javítása, konverterek javítása vagy átdolgozása).
+
 ## Build infrastruktúra
-Minden alkalommal, amikor egy SemVer-formátumú (pl. `v1.2.3`) taget pusholnak a `main` branch-re, elindul egy GitHub Actions workflow, ami a következőket teszi:
+
+Minden alkalommal, amikor új GitHub release-t publikálunk, automatikusan elindul a Deploy GitHub Actions workflow, ami a következőket teszi:
 
 - Lefuttat több konvertert (OpenSong, JSON, Diatár, stb).
 - A JSON kimenetet átmásolja FTP-vel az Emmet tárhelyére.
-- Készít egy új release-t, aminek a letöltései közé feltölti a konverziók eredményeit.
+- Az őt triggerelő release assetjei közé feltölti a konverziók eredményeit.
 
 Az elkészült fájlok közül a laikusok számára is relevánsakat a [főoldalon](./Home.md) listázzuk. A többi fájl:
 
 - [emmet.json](https://github.com/emmanuelkozosseg/edra/releases/latest/download/emmet.json) – az Emmet által használt JSON formátum; az összes ének YAML-je egyetlen JSON-ba összeolvasztva
+
+### Build és deployment futtatása saját forkon
+
+A Deploy workflow kézzel is elindítható. Ilyenkor nem tölti fel az eredményeket release-hez, viszont a saját tárhelyedre deploy-olja a dalokat. Ehhez a következő repószintű változókat kell beállítani:
+
+- `FTP_HOST`: az FTP-szerver címe
+- `FTP_USERNAME`
+- `FTP_PASSWORD` (secretnek kell lennie, nem változónak)
+- `FTP_SUBDIR`
+
+Ha a céltárhelyre már kideploy-oltad az Emmetet, akkor a megfelelő helyre fogja feltölteni a dalokat, és egy működőképes, saját dev Emmetet kapsz.
 
 ## Konverter
 A `/bin/convert.py` végzi az Emmet.yaml formátumú énekek konvertálását más formátumokba.
